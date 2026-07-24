@@ -91,11 +91,6 @@ class GStreamerRenderer:
                 if element:
                     self.pipeline.add(element)
             
-            # Link elements
-            # Video path: filesrc -> decodebin -> videoconvert -> videoscale -> video_encoder
-            # Audio path: audio_mixer -> audioconvert -> audio_encoder
-            # Muxer: video_encoder + audio_encoder -> muxer -> filesink
-            
             logger.info("Render pipeline built successfully")
             return True
         
